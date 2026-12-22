@@ -1,9 +1,11 @@
+package watch;
+
 import javax.swing.*;
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
-public class watch extends JFrame {
+public class Watch extends JFrame {
     private JLabel timeLabel;
     private JTextArea recordedArea;
     private JButton startButton;
@@ -14,7 +16,7 @@ public class watch extends JFrame {
     private int elapsedSeconds = 0;
     private int recordCount = 0;
 
-    public watch() {
+    public Watch() {
         setTitle("Stopwatch");
         setSize(650, 260);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
@@ -121,7 +123,7 @@ public class watch extends JFrame {
         SwingUtilities.invokeLater(new Runnable() {
             @Override
             public void run() {
-                new watch().setVisible(true);
+                new Watch().setVisible(true);
             }
         });
     }
